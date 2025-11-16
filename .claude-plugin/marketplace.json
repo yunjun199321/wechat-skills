@@ -1,0 +1,49 @@
+{
+  "name": "wechat-skills",
+  "owner": {
+    "name": "Yun Jun",
+    "email": "yunjun@example.com"
+  },
+  "metadata": {
+    "description": "WeChat content creation, analysis, and optimization skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-detector",
+      "description": "Comprehensive Chinese AI writing detection and scoring system. Detects AI-generated content, scores AI flavor, and analyzes writing authenticity with a 100-point scoring system.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./ai-detector"
+      ]
+    },
+    {
+      "name": "humanize",
+      "description": "Transform AI-generated tech content into authentic, human-flavored writing. Applies frontline perspective, real-world stories, and conversational Chinese tech writing style.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./humanize"
+      ]
+    },
+    {
+      "name": "wechat-scorer",
+      "description": "Comprehensive scoring system for WeChat Official Account articles based on 2024 algorithm mechanics. 7-dimension 100-point framework covering title, opening, content, structure, visuals, engagement, and compliance.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./wechat-scorer"
+      ]
+    },
+    {
+      "name": "wechat-writer",
+      "description": "微信公众号内容创作专家。提供标题优化、内容策划、排版规范、互动引导、算法优化等全方位写作指导。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./wechat-writer"
+      ]
+    }
+  ]
+}
